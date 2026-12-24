@@ -1,15 +1,9 @@
-<!--
-  Modern Animated GitHub Profile README
-  Customize everything in profile.config.json — GitHub Actions refreshes
-  both terminal-*.svg and arcade-*.svg automatically every 12 hours.
--->
-
 <div align="center">
   <a href="https://github.com/SreeshanthReddy46">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
-      <img alt="Developer Terminal Profile" src="./assets/terminal-dark.svg" width="100%" />
+      <img alt="Sreeshanth Reddy — Developer Terminal Profile" src="./assets/terminal-dark.svg" width="100%" />
     </picture>
   </a>
 </div>
@@ -18,56 +12,58 @@
 
 ## Featured Projects
 
-<!-- Spotlight Project Card (wide 2-column split) -->
 <table>
   <tr>
     <td width="56%" valign="middle">
-      <a href="https://github.com/SreeshanthReddy46/aura-lab">
-        <img src="./assets/project-spotlight.png" alt="Aura Lab — Featured Project" width="100%" />
+      <a href="https://github.com/SreeshanthReddy46/Risklens">
+        <img src="./assets/project-spotlight.png" alt="RiskLens — Real-Time UPI Fraud Detection" width="100%" />
       </a>
     </td>
     <td width="44%" valign="middle">
-      <sub><code>FEATURED · 2026</code></sub>
-      <h3><a href="https://github.com/SreeshanthReddy46/aura-lab">Aura Lab</a></h3>
-      <p>Real-time AI workflow orchestration studio with node-based routing, deterministic event replay, and sub-30ms edge telemetry.</p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Go</code> <code>Gemini</code></p>
-      <a href="https://github.com/SreeshanthReddy46/aura-lab"><strong>View Repository →</strong></a>
+      <sub><code>FEATURED · FINTECH AI</code></sub>
+      <h3><a href="https://github.com/SreeshanthReddy46/Risklens">RiskLens</a></h3>
+      <p>End-to-end real-time UPI fraud detection &amp; decisioning system scoring transactions in <strong>&lt;50ms p95</strong>, with <strong>TreeSHAP + LLM narratives</strong> and <strong>PSI drift monitoring</strong>.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>TreeSHAP</code> <code>Docker</code></p>
+      <a href="https://github.com/SreeshanthReddy46/Risklens"><strong>View Repository →</strong></a>
     </td>
   </tr>
 </table>
 
-<!-- Three Compact Project Cards -->
 <table>
   <tr>
     <td width="33.33%" valign="top">
-      <a href="https://github.com/SreeshanthReddy46/monopress">
-        <img src="./assets/project-1.png" alt="MonoPress" width="100%" />
+      <a href="https://github.com/SreeshanthReddy46/Wren-VibeScan">
+        <img src="./assets/project-1.png" alt="Wren — AI Code Security Scanner" width="100%" />
       </a>
-      <h4><a href="https://github.com/SreeshanthReddy46/monopress">MonoPress</a></h4>
-      <sub>Transforms articles and Markdown notes into crisp 1-page editorial summaries with dithered diagrams.</sub>
+      <h4><a href="https://github.com/SreeshanthReddy46/Wren-VibeScan">Wren</a></h4>
+      <sub>Published npm security CLI (<code>wren-security</code>) &amp; GitHub Action scanning AI-generated code for exposed secrets and missing auth checks.</sub>
       <br /><br />
-      <code>Python</code> <code>Typst</code> <code>CLI</code>
+      <code>TypeScript</code> <code>Claude API</code> <code>npm</code>
     </td>
     <td width="33.33%" valign="top">
-      <a href="https://github.com/SreeshanthReddy46/pulsegrid">
-        <img src="./assets/project-2.png" alt="PulseGrid" width="100%" />
+      <a href="https://github.com/SreeshanthReddy46/Swastha-setu">
+        <img src="./assets/project-2.png" alt="Swastha Setu — Voice-First Health Triage" width="100%" />
       </a>
-      <h4><a href="https://github.com/SreeshanthReddy46/pulsegrid">PulseGrid</a></h4>
-      <sub>Minimalist distributed trace viewer and latency profiler built for modern Go and TypeScript services.</sub>
+      <h4><a href="https://github.com/SreeshanthReddy46/Swastha-setu">Swastha Setu</a></h4>
+      <sub>Voice-first multilingual health triage &amp; verified hospital and blood-bank locator designed for rural, low-literacy users across India.</sub>
       <br /><br />
-      <code>Go</code> <code>React</code> <code>OpenTelemetry</code>
+      <code>TypeScript</code> <code>Gemini</code> <code>Sarvam AI</code>
     </td>
     <td width="33.33%" valign="top">
-      <a href="https://github.com/SreeshanthReddy46/vaultdrop">
-        <img src="./assets/project-3.png" alt="VaultDrop" width="100%" />
+      <a href="https://github.com/SreeshanthReddy46/Lucida">
+        <img src="./assets/project-3.png" alt="Lucida — LLM Observability & Eval Harness" width="100%" />
       </a>
-      <h4><a href="https://github.com/SreeshanthReddy46/vaultdrop">VaultDrop</a></h4>
-      <sub>Zero-knowledge encrypted file relay with ephemeral links and client-side WebCrypto key exchange.</sub>
+      <h4><a href="https://github.com/SreeshanthReddy46/Lucida">Lucida</a></h4>
+      <sub>Drop-in LLM observability &amp; evaluation harness with async rubric judging, live SSE streaming, and a Next.js metrics dashboard.</sub>
       <br /><br />
-      <code>Rust</code> <code>WebCrypto</code> <code>Edge</code>
+      <code>Python</code> <code>Next.js</code> <code>SSE</code>
     </td>
   </tr>
 </table>
+
+<p align="right">
+  <sub>More builds: <a href="https://github.com/SreeshanthReddy46/aether-llm">aether-llm</a> · <a href="https://github.com/SreeshanthReddy46/Smriti">Smriti</a> · <a href="https://github.com/SreeshanthReddy46/ollama_monitor">ollama_monitor</a> · <a href="https://github.com/SreeshanthReddy46/composio">composio</a></sub>
+</p>
 
 <br />
 
@@ -77,7 +73,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/arcade-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/arcade-light.svg" />
-    <img alt="Contribution Arcade — Space Shooter" src="./assets/arcade-dark.svg" width="100%" />
+    <img alt="Sreeshanth Reddy — Contribution Arcade" src="./assets/arcade-dark.svg" width="100%" />
   </picture>
 </div>
 
@@ -85,9 +81,9 @@
 
 <div align="center">
   <sub>
-    Crafted with Markdown · HTML · SVG · GitHub Actions &nbsp;·&nbsp;
-    <a href="mailto:you@example.com">Email</a> &nbsp;·&nbsp;
-    <a href="https://linkedin.com/in/SreeshanthReddy46">LinkedIn</a> &nbsp;·&nbsp;
-    <a href="https://yourdomain.dev">Website</a>
+    <a href="https://portfolio.sreeshanth.workers.dev/">Portfolio</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/sreeshanth-reddy-444302341">LinkedIn</a> &nbsp;·&nbsp;
+    <a href="mailto:sreeshanthreddy2529@gmail.com">Email</a> &nbsp;·&nbsp;
+    Auto-synced every 12h via GitHub Actions
   </sub>
 </div>

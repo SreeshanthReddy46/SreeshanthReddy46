@@ -2,7 +2,7 @@
   "username": "SreeshanthReddy46",
   "display_name": "Sreeshanth Reddy",
   "prompt_label": "sreeshanth@github",
-  "tagline": "Full-Stack & AI Systems Engineer",
+  "tagline": "AI Developer & UI/UX Engineer",
   "accent_color": "#F5A623",
   "accent_light": "#B45309",
   "avatar_path": "assets/avatar.png",
@@ -10,39 +10,39 @@
     {
       "title": "System",
       "items": [
-        ["OS", "macOS / Linux"],
-        ["Uptime", "3+ years building software"],
-        ["Location", "Bengaluru, India"],
-        ["Focus", "Full-Stack · AI Systems · Design Eng"],
-        ["IDE", "VS Code · Neovim"],
-        ["Frontend", "React, Next.js, TypeScript, Tailwind"],
-        ["Backend", "Python, Node.js, Go, FastAPI"],
-        ["Data", "PostgreSQL, Redis, Prisma, Vector DB"],
-        ["Tools", "Docker, Git, GitHub Actions, AWS"],
-        ["Languages", "English, Hindi"]
+        ["Location", "India"],
+        ["Role", "AI Developer & UI/UX Engineer"],
+        ["Focus", "GenAI · Multi-Agent Systems · Product UI"],
+        ["Open To", "SDE · AI/ML · Forward-Deployed Roles"],
+        ["Languages", "Python, TypeScript, JavaScript, C++"],
+        ["Frontend", "Next.js, React, Tailwind CSS, HTML"],
+        ["GenAI & ML", "PyTorch, RAG, LangChain, LangGraph"],
+        ["Backend", "FastAPI, PostgreSQL, Supabase, ChromaDB"],
+        ["Tools", "Docker, Git, GitHub Actions, CUDA, npm"]
       ]
     },
     {
-      "title": "Highlights",
+      "title": "Certifications",
       "items": [
-        ["Finalist", "National AI Buildathon 2026"],
-        ["Winner", "Best Developer Tool — Hack Weekend"],
-        ["Open Source", "Hacktoberfest Maintainer & Contributor"]
+        ["Anthropic", "Advanced Model Context Protocol (MCP)"],
+        ["Anthropic", "AI Fluency for Students"],
+        ["OpenAI", "Agents and Workflow"],
+        ["Cisco", "Introduction to Modern AI"]
       ]
     },
     {
       "title": "Contact",
       "items": [
-        ["Email", "you@example.com"],
+        ["Email", "sreeshanthreddy2529@gmail.com"],
         ["GitHub", "github.com/SreeshanthReddy46"],
-        ["LinkedIn", "linkedin.com/in/SreeshanthReddy46"],
-        ["Website", "yourdomain.dev"]
+        ["LinkedIn", "linkedin.com/in/sreeshanth-reddy-444302341"],
+        ["Portfolio", "portfolio.sreeshanth.workers.dev"]
       ]
     },
     {
       "title": "Education",
       "items": [
-        ["Degree", "B.Tech in Computer Science (2023–2027)"]
+        ["Degree", "B.Tech in Computer Science (CSE)"]
       ]
     },
     {
@@ -56,33 +56,33 @@
     }
   ],
   "spotlight": {
-    "title": "Aura Lab",
-    "badge": "FEATURED · 2026",
-    "description": "Real-time AI workflow orchestration studio with node-based routing, deterministic event replay, and sub-30ms edge telemetry.",
-    "tags": ["Next.js", "TypeScript", "Go", "Gemini"],
-    "url": "https://github.com/SreeshanthReddy46/aura-lab",
+    "title": "RiskLens",
+    "badge": "FEATURED · FINTECH AI",
+    "description": "End-to-end real-time UPI fraud detection & decisioning system scoring transactions in <50ms p95, with TreeSHAP + LLM narratives and PSI drift monitoring.",
+    "tags": ["Python", "FastAPI", "TreeSHAP", "Docker"],
+    "url": "https://github.com/SreeshanthReddy46/Risklens",
     "image": "assets/project-spotlight.png"
   },
   "projects": [
     {
-      "title": "MonoPress",
-      "description": "Transforms articles and Markdown notes into crisp 1-page editorial summaries with dithered diagrams.",
-      "tags": ["Python", "Typst", "CLI"],
-      "url": "https://github.com/SreeshanthReddy46/monopress",
+      "title": "Wren",
+      "description": "Published npm security CLI (wren-security) & GitHub Action scanning AI-generated code for exposed secrets and missing auth checks.",
+      "tags": ["TypeScript", "Claude API", "npm"],
+      "url": "https://github.com/SreeshanthReddy46/Wren-VibeScan",
       "image": "assets/project-1.png"
     },
     {
-      "title": "PulseGrid",
-      "description": "Minimalist distributed trace viewer and latency profiler built for modern Go and TypeScript services.",
-      "tags": ["Go", "React", "OpenTelemetry"],
-      "url": "https://github.com/SreeshanthReddy46/pulsegrid",
+      "title": "Swastha Setu",
+      "description": "Voice-first multilingual health triage & verified hospital and blood-bank locator designed for rural, low-literacy users across India.",
+      "tags": ["TypeScript", "Gemini", "Sarvam AI"],
+      "url": "https://github.com/SreeshanthReddy46/Swastha-setu",
       "image": "assets/project-2.png"
     },
     {
-      "title": "VaultDrop",
-      "description": "Zero-knowledge encrypted file relay with ephemeral links and client-side WebCrypto key exchange.",
-      "tags": ["Rust", "WebCrypto", "Edge"],
-      "url": "https://github.com/SreeshanthReddy46/vaultdrop",
+      "title": "Lucida",
+      "description": "Drop-in LLM observability & evaluation harness with async rubric judging, live SSE streaming, and a Next.js metrics dashboard.",
+      "tags": ["Python", "Next.js", "SSE"],
+      "url": "https://github.com/SreeshanthReddy46/Lucida",
       "image": "assets/project-3.png"
     }
   ],
@@ -90,6 +90,6 @@
     "title": "CONTRIBUTION ARCADE",
     "ship_label": "WAVE 01",
     "loop_seconds": 18,
-    "targets_per_cycle": 48
+    "targets_per_cycle": 40
   }
 }
