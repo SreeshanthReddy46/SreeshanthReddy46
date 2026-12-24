@@ -26,6 +26,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Generate hero ASCII banner, floating logos & social icons (dark & light)
+        run: python3 scripts/generate_hero.py
+
       - name: Generate animated section headers & footer (dark & light)
         run: python3 scripts/generate_banners.py
 
