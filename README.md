@@ -1,16 +1,4 @@
 <div align="center">
-  <a href="https://github.com/SreeshanthReddy46">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
-      <img alt="Sreeshanth Reddy — Animated Human/Robot Terminal Profile" src="./assets/terminal-dark.svg" width="100%" />
-    </picture>
-  </a>
-</div>
-
-<br />
-
-<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-projects-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/header-projects-light.svg" />

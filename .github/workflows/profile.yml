@@ -26,12 +26,6 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate terminal Human/Robot morph SVGs (dark & light)
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_USERNAME: ${{ github.repository_owner }}
-        run: python3 scripts/generate_terminal.py
-
       - name: Generate animated section headers & footer (dark & light)
         run: python3 scripts/generate_banners.py
 
