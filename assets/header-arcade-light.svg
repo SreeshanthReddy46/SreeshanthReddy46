@@ -1,36 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1960" height="112" viewBox="0 0 980 56" role="img" aria-label="Contribution Arcade">
+<svg xmlns="http://www.w3.org/2000/svg" width="1960" height="104" viewBox="0 0 980 52" role="img" aria-label="Contribution Arcade">
   <defs>
     <linearGradient id="shimmer-arcade-light" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#0284C7" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#0284C7" stop-opacity="0.95"/>
       <stop offset="100%" stop-color="#1A7F37" stop-opacity="0"/>
     </linearGradient>
+    <clipPath id="type-arcade-light">
+      <rect x="34" y="6" width="0" height="30">
+        <animate attributeName="width"
+                 keyTimes="0;0.13;0.90;0.96;1"
+                 values="0;184;184;0;0"
+                 dur="12.0s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
-      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
     </style>
   </defs>
 
-  
-        <g transform="translate(8, 16)">
-          <g fill="#0284C7">
-            <rect x="4" y="0" width="2" height="2"/><rect x="14" y="0" width="2" height="2"/>
-            <rect x="6" y="2" width="2" height="2"/><rect x="12" y="2" width="2" height="2"/>
-            <rect x="4" y="4" width="12" height="2"/>
-            <rect x="2" y="6" width="4" height="2"/><rect x="8" y="6" width="4" height="2"/><rect x="14" y="6" width="4" height="2"/>
-            <rect x="0" y="8" width="20" height="4"/>
-            <rect x="2" y="12" width="2" height="2"/><rect x="6" y="12" width="8" height="2"/><rect x="16" y="12" width="2" height="2"/>
-            <animateTransform attributeName="transform" type="translate" values="0 -1.5;0 1.5;0 -1.5" dur="1.8s" repeatCount="indefinite"/>
-          </g>
-          <rect x="6" y="8" width="2" height="2" fill="#B45309"/>
-          <rect x="12" y="8" width="2" height="2" fill="#B45309"/>
-        </g>
-  <text x="42" y="31" class="sans" font-size="19" font-weight="700" fill="#1F2328" letter-spacing="-0.2">Contribution Arcade</text>
-  <text x="978" y="29" text-anchor="end" class="mono" font-size="10.5" fill="#656D76" letter-spacing="0.8">02 / 52-WEEK LIVE FEED</text>
+  <!-- Crisp minimalist Lucide vector icon -->
+  <g transform="translate(2, 12) scale(0.833)" fill="none" stroke="#0284C7" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/>
+  </g>
 
-  <!-- Crisp divider with traveling light beam -->
-  <line x1="0" y1="47" x2="980" y2="47" stroke="#D0D7DE" stroke-width="1"/>
-  <rect x="0" y="46" width="220" height="2" rx="1" fill="url(#shimmer-arcade-light)">
-    <animate attributeName="x" values="-220;1000" dur="4.6s" repeatCount="indefinite"/>
+  <!-- Typewriter title reveal -->
+  <g clip-path="url(#type-arcade-light)">
+    <text x="34" y="28" class="sans" font-size="18.5" font-weight="600" fill="#1F2328" letter-spacing="-0.25" textLength="180" lengthAdjust="spacing">Contribution Arcade</text>
+  </g>
+
+  <!-- Synchronized typewriter caret (fades quietly during long crisp hold) -->
+  <rect x="34" y="13" width="2" height="17" rx="1" fill="#0284C7" opacity="0">
+    <animate attributeName="x"
+             keyTimes="0;0.13;0.90;0.96;1"
+             values="34;220;220;34;34"
+             dur="12.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity"
+             keyTimes="0;0.01;0.13;0.16;0.20;0.24;0.28;0.32;0.36;0.96;1"
+             values="0;0.95;0.95;0;0.9;0;0.8;0;0;0;0"
+             dur="12.0s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Hairline divider with smooth traveling light shimmer -->
+  <line x1="0" y1="43" x2="980" y2="43" stroke="#D0D7DE" stroke-width="1"/>
+  <rect x="-240" y="42.25" width="240" height="1.5" rx="0.75" fill="url(#shimmer-arcade-light)">
+    <animate attributeName="x" values="-240;1020" dur="5.2s" repeatCount="indefinite"/>
   </rect>
 </svg>

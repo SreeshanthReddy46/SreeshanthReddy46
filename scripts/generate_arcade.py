@@ -8,7 +8,6 @@ All animation uses pure SVG/CSS so it runs natively inside GitHub READMEs.
 
 from __future__ import annotations
 
-import html
 import json
 import os
 import random
@@ -28,7 +27,7 @@ THEMES = {
         "border": "#21262D",
         "divider": "#1B222C",
         "text": "#E6EDF3",
-        "muted": "#7D8590",
+        "muted": "#8B949E",
         "accent": "#F5A623",
         "accent_bright": "#FFD580",
         "star": "#C9D1D9",
@@ -36,7 +35,6 @@ THEMES = {
         "ship_wing": "#4C8BF5",
         "ship_core": "#F5A623",
         "ship_flame": "#FF7B72",
-        "laser": "#F5A623",
         "cells": ["#141A23", "#0E4429", "#006D32", "#26A641", "#39D353"],
         "ghost": "#11161D",
         "ghost_stroke": "#1C232D",
@@ -55,7 +53,6 @@ THEMES = {
         "ship_wing": "#0969DA",
         "ship_core": "#D97706",
         "ship_flame": "#CF222E",
-        "laser": "#D97706",
         "cells": ["#EBEDF0", "#9BE9A8", "#40C463", "#30A14E", "#216E39"],
         "ghost": "#F0F2F5",
         "ghost_stroke": "#E1E6EC",
@@ -74,7 +71,6 @@ def sample_calendar() -> tuple[list[list[int]], int, int]:
     weeks = 52
     grid: list[list[int]] = []
     total = 0
-    # Create natural project sprint clusters across the year
     hotspots = [8, 17, 25, 36, 44, 49]
     for w in range(weeks):
         col: list[int] = []
@@ -97,7 +93,6 @@ def sample_calendar() -> tuple[list[list[int]], int, int]:
             col.append(lvl)
             total += cnt
         grid.append(col)
-    # Give a nice active recent streak
     for w in range(49, 52):
         for d in range(7):
             if grid[w][d] == 0 and (w < 51 or d < 5):
@@ -188,12 +183,10 @@ def build_target_sequence(grid: list[list[int]], max_targets: int = 34) -> list[
 
     cols_left = sorted(active_by_col.keys())
     targets: list[tuple[int, int, int]] = []
-    # Sweep left→right, then right→left, picking the lowest remaining block
     forward = True
     while len(targets) < max_targets:
         pass_cols = cols_left if forward else list(reversed(cols_left))
         picked_any = False
-        # Stride so ship makes sleek wide sweeps instead of tiny adjacent jitters
         for idx, c in enumerate(pass_cols):
             if idx % 2 != 0 and len(pass_cols) > 10:
                 continue
@@ -205,7 +198,6 @@ def build_target_sequence(grid: list[list[int]], max_targets: int = 34) -> list[
                 if len(targets) >= max_targets:
                     break
         if not picked_any:
-            # Fallback to any remaining cols
             remaining = [c for c in cols_left if active_by_col.get(c)]
             if not remaining:
                 break
@@ -222,7 +214,6 @@ def build_target_sequence(grid: list[list[int]], max_targets: int = 34) -> list[
 
 def render_pixel_ship(t: dict, scale: float = 2.0) -> str:
     """Render a crisp symmetric pixel-art Galaga fighter centered around (0, 0)."""
-    # 11 cols x 8 rows pixel matrix
     pixels = [
         (5, 0, "hull"),
         (5, 1, "hull"),
@@ -247,7 +238,6 @@ def render_pixel_ship(t: dict, scale: float = 2.0) -> str:
             f'<rect x="{ox + px * scale:.1f}" y="{oy + py * scale:.1f}" '
             f'width="{scale:.1f}" height="{scale:.1f}" fill="{color_map[kind]}"/>'
         )
-    # Subtle animated twin engine flames
     flame_y = oy + 7.2 * scale
     rects.append(
         f'<rect x="{ox + 4 * scale:.1f}" y="{flame_y:.1f}" width="{scale:.1f}" height="{scale * 1.4:.1f}" fill="{t["ship_flame"]}">'
@@ -274,34 +264,31 @@ def render_svg(
     t = THEMES[theme_name]
     accent = config.get("accent_color", t["accent"]) if theme_name == "dark" else config.get("accent_light", t["accent"])
     arcade_cfg = config.get("arcade", {})
-    title = arcade_cfg.get("title", "CONTRIBUTION ARCADE")
-    wave_label = arcade_cfg.get("ship_label", "WAVE 01")
     duration = float(arcade_cfg.get("loop_seconds", 18))
     max_targets = min(int(arcade_cfg.get("targets_per_cycle", 34)), 40)
 
     w, h = 980, 272
-    hud_h = 40
+    hud_h = 42
     cell = 12
     gap = 4
     stride = cell + gap
     weeks = 52
     grid_w = weeks * stride - gap  # 828
     x0 = (w - grid_w) / 2.0        # 76
-    y0 = 62.0
+    y0 = 66.0
     ship_y = 224.0
     muzzle_y = 212.0
 
     targets = build_target_sequence(grid, max_targets=max_targets)
     hit_map: dict[tuple[int, int], tuple[float, float]] = {}
 
-    # Compute normalized keyframe schedule [0..1] across loop duration
     ship_kt: list[str] = []
     ship_vals: list[str] = []
     lasers_svg: list[str] = []
     bursts_svg: list[str] = []
 
     if targets:
-        slot = 0.88 / len(targets)  # reserve final 12% for smooth wave reset
+        slot = 0.88 / len(targets)
         first_x = x0 + targets[0][0] * stride + cell / 2.0
         ship_kt.append("0.0000")
         ship_vals.append(f"{first_x:.1f} {ship_y:.1f}")
@@ -376,7 +363,7 @@ def render_svg(
             f'</circle>'
         )
 
-    # Render contribution grid
+    # Contribution grid
     cells_svg: list[str] = []
     for col in range(weeks):
         for row in range(7):
@@ -390,7 +377,6 @@ def render_svg(
                 t_fade = min(0.95, t_hit + 0.018)
                 t_reset_start = 0.94
                 t_reset_end = 0.99
-                # Subtle ghost slot underneath so empty space feels intentional
                 cells_svg.append(
                     f'<rect x="{x:.1f}" y="{y:.1f}" width="{cell}" height="{cell}" rx="2.5" '
                     f'fill="{t["ghost"]}" stroke="{t["ghost_stroke"]}" stroke-width="0.6"/>'
@@ -413,70 +399,57 @@ def render_svg(
                     f'fill="{fill}" opacity="{0.92 if lvl > 0 else 0.72}"/>'
                 )
 
-    # Corner arcade reticle brackets
-    b_col = accent
-    b_op = "0.45"
-    brackets = (
-        f'<path d="M18,{hud_h + 14} L18,{hud_h + 26} M18,{hud_h + 14} L30,{hud_h + 14}" stroke="{b_col}" stroke-width="1.2" opacity="{b_op}" fill="none"/>'
-        f'<path d="M{w - 18},{hud_h + 14} L{w - 18},{hud_h + 26} M{w - 18},{hud_h + 14} L{w - 30},{hud_h + 14}" stroke="{b_col}" stroke-width="1.2" opacity="{b_op}" fill="none"/>'
-        f'<path d="M18,{h - 14} L18,{h - 26} M18,{h - 14} L30,{h - 14}" stroke="{b_col}" stroke-width="1.2" opacity="{b_op}" fill="none"/>'
-        f'<path d="M{w - 18},{h - 14} L{w - 18},{h - 26} M{w - 18},{h - 14} L{w - 30},{h - 14}" stroke="{b_col}" stroke-width="1.2" opacity="{b_op}" fill="none"/>'
-    )
-
-    # Subtle bottom-right legend ramp (positioned comfortably inside reticle brackets)
-    legend_x = w - 180
+    # Bottom-right legend aligned cleanly to the grid's right edge (x0 + grid_w = 904)
+    grid_right = x0 + grid_w  # 904
     legend_y = h - 24
+    # Layout: "Less" (26w) + 8gap + 5 squares (5*9 + 4*4 = 61w) + 8gap + "More" (28w) = 131px total
+    more_x = grid_right
+    sq_start_x = grid_right - 32 - 61
+    less_x = sq_start_x - 8
     legend_squares = "".join(
-        f'<rect x="{legend_x + 34 + i * 13}" y="{legend_y}" width="9" height="9" rx="2" fill="{c}"/>'
+        f'<rect x="{sq_start_x + i * 13:.1f}" y="{legend_y}" width="9" height="9" rx="2" fill="{c}"/>'
         for i, c in enumerate(t["cells"])
     )
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w * 2}" height="{h * 2}" viewBox="0 0 {w} {h}" role="img" aria-label="Animated Space Shooter Contribution Arcade">
-  <title>Contribution Arcade — Space Shooter</title>
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w * 2}" height="{h * 2}" viewBox="0 0 {w} {h}" role="img" aria-label="Animated Contribution Arcade">
+  <title>Contribution Arcade</title>
   <defs>
     <radialGradient id="arenaGlow-{theme_name}" cx="50%" cy="88%" r="48%">
       <stop offset="0%" stop-color="{accent}" stop-opacity="{0.09 if theme_name == 'dark' else 0.05}"/>
       <stop offset="100%" stop-color="{accent}" stop-opacity="0"/>
     </radialGradient>
     <style>
+      .sans {{
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+      }}
       .mono {{
         font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
       }}
     </style>
   </defs>
 
-  <!-- Outer frame -->
-  <rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="14" fill="{t["outer_bg"]}" stroke="{t["border"]}" stroke-width="1.2"/>
+  <!-- Clean outer frame -->
+  <rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="12" fill="{t["outer_bg"]}" stroke="{t["border"]}" stroke-width="1"/>
 
-  <!-- Subtle bottom spotlight glow -->
-  <rect x="1" y="{hud_h}" width="{w - 2}" height="{h - hud_h - 1}" rx="13" fill="url(#arenaGlow-{theme_name})"/>
+  <!-- Subtle bottom arena glow -->
+  <rect x="1" y="{hud_h}" width="{w - 2}" height="{h - hud_h - 1}" rx="11" fill="url(#arenaGlow-{theme_name})"/>
 
-  <!-- Top HUD bar -->
-  <path d="M1,14 A13,13 0 0 1 14,1 L{w - 14},1 A13,13 0 0 1 {w - 1},14 L{w - 1},{hud_h} L1,{hud_h} Z" fill="{t["hud_bg"]}"/>
+  <!-- Minimal top bar -->
+  <path d="M1,12 A11,11 0 0 1 12,1 L{w - 12},1 A11,11 0 0 1 {w - 1},12 L{w - 1},{hud_h} L1,{hud_h} Z" fill="{t["hud_bg"]}"/>
   <line x1="1" y1="{hud_h}" x2="{w - 1}" y2="{hud_h}" stroke="{t["divider"]}" stroke-width="1"/>
 
-  <!-- Mini pixel icon + title -->
-  <g transform="translate(26, 20) scale(0.85)">
-    {render_pixel_ship(t, scale=1.55)}
+  <!-- Sleek vector starfighter icon + clean title -->
+  <g transform="translate(20, 12.5)" fill="none" stroke="{accent}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 1.5 L15.5 14 L9 11.2 L2.5 14 Z"/>
+    <circle cx="9" cy="8.2" r="1" fill="{accent}" stroke="none"/>
   </g>
-  <text x="48" y="24" class="mono" font-size="11.5" font-weight="700" fill="{t["text"]}" letter-spacing="1.2">{html.escape(title)}</text>
-  <rect x="218" y="12" width="66" height="17" rx="4" fill="{accent}" opacity="0.14"/>
-  <text x="251" y="24" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="{accent}" letter-spacing="0.8">{html.escape(wave_label)}</text>
+  <text x="45" y="25" class="sans" font-size="13" font-weight="600" fill="{t["text"]}" letter-spacing="-0.15">Contribution Arcade</text>
 
-  <!-- Right HUD stats -->
-  <text x="{w - 24}" y="24" text-anchor="end" class="mono" font-size="11" xml:space="preserve">
-    <tspan fill="{t["muted"]}">COMMITS </tspan><tspan fill="{t["text"]}" font-weight="700">{total_contributions:,}</tspan>
-    <tspan fill="{t["divider"]}">   │   </tspan>
-    <tspan fill="{t["muted"]}">STREAK </tspan><tspan fill="{accent}" font-weight="700">{streak}d</tspan>
-    <tspan fill="{t["divider"]}">   │   </tspan>
-    <tspan fill="{t["muted"]}">TARGETS </tspan><tspan fill="{t["text"]}" font-weight="700">{len(targets)}</tspan>
-  </text>
+  <!-- Minimal right-side counters -->
+  <text x="{w - 22}" y="25" text-anchor="end" class="mono" font-size="11" fill="{t["muted"]}"><tspan fill="{t["text"]}" font-weight="600">{total_contributions:,}</tspan> commits  ·  <tspan fill="{accent}" font-weight="600">{streak}d</tspan> streak</text>
 
-  <!-- Starfield -->
+  <!-- Twinkling starfield -->
   {"".join(stars_svg)}
-
-  <!-- Reticle brackets -->
-  {brackets}
 
   <!-- Contribution grid -->
   {"".join(cells_svg)}
@@ -497,11 +470,10 @@ def render_svg(
     {render_pixel_ship(t, scale=2.2)}
   </g>
 
-  <!-- Bottom subtle labels -->
-  <text x="38" y="{h - 16}" class="mono" font-size="9.5" fill="{t["muted"]}" letter-spacing="0.6">52 WEEKS · AUTO-SYNCED VIA GITHUB ACTIONS</text>
-  <text x="{legend_x}" y="{h - 16}" class="mono" font-size="9.5" fill="{t["muted"]}">Less</text>
+  <!-- Clean aligned bottom-right legend -->
+  <text x="{less_x:.1f}" y="{h - 16}" text-anchor="end" class="mono" font-size="9.5" fill="{t["muted"]}">Less</text>
   {legend_squares}
-  <text x="{legend_x + 105}" y="{h - 16}" class="mono" font-size="9.5" fill="{t["muted"]}">More</text>
+  <text x="{more_x:.1f}" y="{h - 16}" text-anchor="end" class="mono" font-size="9.5" fill="{t["muted"]}">More</text>
 </svg>
 '''
 
