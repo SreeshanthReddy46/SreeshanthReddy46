@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1960" height="136" viewBox="0 0 980 68" role="img" aria-label="Status Footer Waveform">
+  <defs>
+    <linearGradient id="waveGrad-foot-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F5A623" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#F5A623" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#3FB950" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Hairline animated signal pulse waveform -->
+  <line x1="0" y1="22" x2="980" y2="22" stroke="#21262D" stroke-width="1"/>
+  <path d="M0,22 L280,22 L310,22 L322,12 L334,32 L346,6 L358,36 L370,22 L410,22 L560,22 L578,16 L592,28 L606,10 L620,30 L634,22 L980,22"
+        fill="none" stroke="url(#waveGrad-foot-dark)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
+        stroke-dasharray="240 760" stroke-dashoffset="0">
+    <animate attributeName="stroke-dashoffset" values="1000;0" dur="4.2s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Status line -->
+  <circle cx="288" cy="48" r="3" fill="#3FB950">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="498.0" y="52" text-anchor="middle" class="mono" font-size="10.5" fill="#7D8590" letter-spacing="0.9">OPEN TO SDE · AI/ML · FDE ROLES  //  AUTO-SYNCED EVERY 12H</text>
+</svg>

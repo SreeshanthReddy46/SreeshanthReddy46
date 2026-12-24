@@ -8,7 +8,6 @@ on:
   push:
     paths:
       - "profile.config.json"
-      - "assets/avatar.png"
       - "scripts/**"
       - ".github/workflows/profile.yml"
 
@@ -27,14 +26,14 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Pillow (for optional avatar-to-ASCII conversion)
-        run: pip install --quiet pillow
-
-      - name: Generate terminal neofetch SVGs (dark & light)
+      - name: Generate terminal Human/Robot morph SVGs (dark & light)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
         run: python3 scripts/generate_terminal.py
+
+      - name: Generate animated section headers & footer (dark & light)
+        run: python3 scripts/generate_banners.py
 
       - name: Generate Galaga contribution arcade SVGs (dark & light)
         env:
@@ -46,7 +45,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/terminal-dark.svg assets/terminal-light.svg assets/arcade-dark.svg assets/arcade-light.svg
+          git add assets/*.svg
           if git diff --staged --quiet; then
             echo "No SVG updates needed."
           else

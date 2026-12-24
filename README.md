@@ -3,14 +3,20 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
-      <img alt="Sreeshanth Reddy — Developer Terminal Profile" src="./assets/terminal-dark.svg" width="100%" />
+      <img alt="Sreeshanth Reddy — Animated Human/Robot Terminal Profile" src="./assets/terminal-dark.svg" width="100%" />
     </picture>
   </a>
 </div>
 
 <br />
 
-## Featured Projects
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-projects-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-projects-light.svg" />
+    <img alt="Featured Projects" src="./assets/header-projects-dark.svg" width="100%" />
+  </picture>
+</div>
 
 <table>
   <tr>
@@ -67,7 +73,13 @@
 
 <br />
 
-## Contribution Arcade
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-arcade-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-arcade-light.svg" />
+    <img alt="Contribution Arcade" src="./assets/header-arcade-dark.svg" width="100%" />
+  </picture>
+</div>
 
 <div align="center">
   <picture>
@@ -80,10 +92,15 @@
 <br />
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="Open to SDE, AI/ML & FDE roles" src="./assets/footer-dark.svg" width="100%" />
+  </picture>
+  <br />
   <sub>
     <a href="https://portfolio.sreeshanth.workers.dev/">Portfolio</a> &nbsp;·&nbsp;
     <a href="https://www.linkedin.com/in/sreeshanth-reddy-444302341">LinkedIn</a> &nbsp;·&nbsp;
-    <a href="mailto:sreeshanthreddy2529@gmail.com">Email</a> &nbsp;·&nbsp;
-    Auto-synced every 12h via GitHub Actions
+    <a href="mailto:sreeshanthreddy2529@gmail.com">Email</a>
   </sub>
 </div>

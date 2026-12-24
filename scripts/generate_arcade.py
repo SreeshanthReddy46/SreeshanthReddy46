@@ -431,7 +431,7 @@ def render_svg(
         for i, c in enumerate(t["cells"])
     )
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Animated Space Shooter Contribution Arcade">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w * 2}" height="{h * 2}" viewBox="0 0 {w} {h}" role="img" aria-label="Animated Space Shooter Contribution Arcade">
   <title>Contribution Arcade — Space Shooter</title>
   <defs>
     <radialGradient id="arenaGlow-{theme_name}" cx="50%" cy="88%" r="48%">
