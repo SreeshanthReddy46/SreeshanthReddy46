@@ -32,7 +32,7 @@
 
   <!-- Right HUD stats -->
   <text x="956" y="24" text-anchor="end" class="mono" font-size="11" xml:space="preserve">
-    <tspan fill="#656D76">COMMITS </tspan><tspan fill="#1F2328" font-weight="700">434</tspan>
+    <tspan fill="#656D76">COMMITS </tspan><tspan fill="#1F2328" font-weight="700">435</tspan>
     <tspan fill="#E1E6EC">   │   </tspan>
     <tspan fill="#656D76">STREAK </tspan><tspan fill="#B45309" font-weight="700">1d</tspan>
     <tspan fill="#E1E6EC">   │   </tspan>
