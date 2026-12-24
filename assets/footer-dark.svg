@@ -1,24 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1960" height="148" viewBox="0 0 980 74" role="img" aria-label="Status Footer — Building intelligent AI systems &amp; minimal UIs">
+<svg xmlns="http://www.w3.org/2000/svg" width="1960" height="124" viewBox="0 0 980 62" role="img" aria-label="Status Footer — Building intelligent AI systems &amp; minimal UIs">
   <defs>
-    <linearGradient id="waveGrad-foot-dark" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#F5A623" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#F5A623" stop-opacity="0.75"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95"/>
-      <stop offset="75%" stop-color="#3FB950" stop-opacity="0.75"/>
-      <stop offset="100%" stop-color="#3FB950" stop-opacity="0"/>
-    </linearGradient>
     <clipPath id="fc-foot-dark-0">
-      <rect x="340.4" y="36" width="0" height="26">
+      <rect x="331.4" y="24" width="0" height="28">
         <animate attributeName="width" keyTimes="0;0.0950;0.2750;0.3050;1" values="0;323.2;323.2;0;0" dur="18.0s" repeatCount="indefinite"/>
       </rect>
     </clipPath>
     <clipPath id="fc-foot-dark-1">
-      <rect x="343.9" y="36" width="0" height="26">
+      <rect x="334.9" y="24" width="0" height="28">
         <animate attributeName="width" keyTimes="0;0.3333;0.4283;0.6083;0.6383;1" values="0;0;316.2;316.2;0;0" dur="18.0s" repeatCount="indefinite"/>
       </rect>
     </clipPath>
     <clipPath id="fc-foot-dark-2">
-      <rect x="358.0" y="36" width="0" height="26">
+      <rect x="349.0" y="24" width="0" height="28">
         <animate attributeName="width" keyTimes="0;0.6667;0.7617;0.9417;0.9717;1" values="0;0;288.0;288.0;0;0" dur="18.0s" repeatCount="indefinite"/>
       </rect>
     </clipPath>
@@ -27,52 +20,38 @@
     </style>
   </defs>
 
-  <!-- Minimalist animated hairline pulse waveform -->
-  <line x1="0" y1="20" x2="980" y2="20" stroke="#21262D" stroke-width="1"/>
-  <path d="M0,20 L290,20 L318,20 L328,11 L338,29 L348,6 L358,33 L368,20 L405,20 L570,20 L584,14 L596,26 L608,9 L620,28 L632,20 L980,20"
-        fill="none" stroke="url(#waveGrad-foot-dark)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
-        stroke-dasharray="230 780" stroke-dashoffset="0">
-    <animate attributeName="stroke-dashoffset" values="1010;0" dur="4.6s" repeatCount="indefinite"/>
-  </path>
+  <!-- Plain static hairline divider (no ECG pulse wave) -->
+  <line x1="0" y1="14" x2="980" y2="14" stroke="#21262D" stroke-width="1"/>
 
   <!-- Cycling typewriter status phrases -->
   <g opacity="0">
     <animate attributeName="opacity" keyTimes="0;0.0100;0.2750;0.3050;1" values="1;1;1;0;0" dur="18.0s" repeatCount="indefinite"/>
-    <circle cx="324.4" cy="49" r="2.7" fill="#F5A623">
-      <animate attributeName="opacity" values="0.5;1;0.5" dur="1.8s" repeatCount="indefinite"/>
-    </circle>
     <g clip-path="url(#fc-foot-dark-0)">
-      <text x="340.4" y="53" class="mono" font-size="11.5" fill="#8B949E" textLength="317.2" lengthAdjust="spacing">Building intelligent AI systems &amp; minimal UIs</text>
+      <text x="331.4" y="42" class="mono" font-size="11.5" fill="#8B949E" textLength="317.2" lengthAdjust="spacing">Building intelligent AI systems &amp; minimal UIs</text>
     </g>
-    <rect x="340.4" y="42" width="1.8" height="14" rx="0.9" fill="#F5A623" opacity="0">
-      <animate attributeName="x" keyTimes="0;0.0950;0.2750;1" values="340.4;662.6;662.6;340.4" dur="18.0s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" keyTimes="0;0.0950;0.1300;0.1650;0.2000;0.2350;0.2750;0.3050;1" values="0.95;0.95;0;0.9;0;0.9;0.9;0;0" dur="18.0s" repeatCount="indefinite"/>
+    <rect x="331.4" y="31" width="1.8" height="14" rx="0.9" fill="#F5A623" opacity="0">
+      <animate attributeName="x" keyTimes="0;0.0950;0.2750;1" values="331.4;653.6;653.6;331.4" dur="18.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" keyTimes="0;0.0950;0.1300;0.1650;0.2000;0.2350;0.2750;0.3050;1" values="0.85;0.85;0;0.8;0;0.8;0.8;0;0" dur="18.0s" repeatCount="indefinite"/>
     </rect>
   </g>
   <g opacity="0">
     <animate attributeName="opacity" keyTimes="0;0.3333;0.3433;0.6083;0.6383;1" values="0;0;1;1;0;0" dur="18.0s" repeatCount="indefinite"/>
-    <circle cx="327.9" cy="49" r="2.7" fill="#3FB950">
-      <animate attributeName="opacity" values="0.5;1;0.5" dur="1.8s" repeatCount="indefinite"/>
-    </circle>
     <g clip-path="url(#fc-foot-dark-1)">
-      <text x="343.9" y="53" class="mono" font-size="11.5" fill="#8B949E" textLength="310.2" lengthAdjust="spacing">Open to SDE · AI/ML · Forward-Deployed roles</text>
+      <text x="334.9" y="42" class="mono" font-size="11.5" fill="#8B949E" textLength="310.2" lengthAdjust="spacing">Open to SDE · AI/ML · Forward-Deployed roles</text>
     </g>
-    <rect x="343.9" y="42" width="1.8" height="14" rx="0.9" fill="#3FB950" opacity="0">
-      <animate attributeName="x" keyTimes="0;0.3333;0.4283;0.6083;1" values="343.9;343.9;659.1;659.1;343.9" dur="18.0s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" keyTimes="0;0.3333;0.3433;0.4283;0.4633;0.4983;0.5333;0.5683;0.6083;0.6383;1" values="0;0;0.95;0.95;0;0.9;0;0.9;0.9;0;0" dur="18.0s" repeatCount="indefinite"/>
+    <rect x="334.9" y="31" width="1.8" height="14" rx="0.9" fill="#8B949E" opacity="0">
+      <animate attributeName="x" keyTimes="0;0.3333;0.4283;0.6083;1" values="334.9;334.9;650.1;650.1;334.9" dur="18.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" keyTimes="0;0.3333;0.3433;0.4283;0.4633;0.4983;0.5333;0.5683;0.6083;0.6383;1" values="0;0;0.85;0.85;0;0.8;0;0.8;0.8;0;0" dur="18.0s" repeatCount="indefinite"/>
     </rect>
   </g>
   <g opacity="0">
     <animate attributeName="opacity" keyTimes="0;0.6667;0.6767;0.9417;0.9717;1" values="0;0;1;1;0;0" dur="18.0s" repeatCount="indefinite"/>
-    <circle cx="342.0" cy="49" r="2.7" fill="#38BDF8">
-      <animate attributeName="opacity" values="0.5;1;0.5" dur="1.8s" repeatCount="indefinite"/>
-    </circle>
     <g clip-path="url(#fc-foot-dark-2)">
-      <text x="358.0" y="53" class="mono" font-size="11.5" fill="#8B949E" textLength="282.0" lengthAdjust="spacing">Auto-synced every 12h via GitHub Actions</text>
+      <text x="349.0" y="42" class="mono" font-size="11.5" fill="#8B949E" textLength="282.0" lengthAdjust="spacing">Auto-synced every 12h via GitHub Actions</text>
     </g>
-    <rect x="358.0" y="42" width="1.8" height="14" rx="0.9" fill="#38BDF8" opacity="0">
-      <animate attributeName="x" keyTimes="0;0.6667;0.7617;0.9417;1" values="358.0;358.0;645.0;645.0;358.0" dur="18.0s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" keyTimes="0;0.6667;0.6767;0.7617;0.7967;0.8317;0.8667;0.9017;0.9417;0.9717;1" values="0;0;0.95;0.95;0;0.9;0;0.9;0.9;0;0" dur="18.0s" repeatCount="indefinite"/>
+    <rect x="349.0" y="31" width="1.8" height="14" rx="0.9" fill="#38BDF8" opacity="0">
+      <animate attributeName="x" keyTimes="0;0.6667;0.7617;0.9417;1" values="349.0;349.0;636.0;636.0;349.0" dur="18.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" keyTimes="0;0.6667;0.6767;0.7617;0.7967;0.8317;0.8667;0.9017;0.9417;0.9717;1" values="0;0;0.85;0.85;0;0.8;0;0.8;0.8;0;0" dur="18.0s" repeatCount="indefinite"/>
     </rect>
   </g>
 </svg>

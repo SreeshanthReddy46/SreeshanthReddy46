@@ -57,110 +57,36 @@
   </picture>
 </div>
 
-<table>
-  <tr>
-    <td width="56%" valign="middle">
-      <a href="https://github.com/SreeshanthReddy46/Risklens">
-        <img src="./assets/project-spotlight.png" alt="RiskLens — Real-Time UPI Fraud Detection" width="100%" />
-      </a>
-    </td>
-    <td width="44%" valign="middle">
-      <h3>
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/shield-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/icons/shield-light.svg" />
-          <img src="./assets/icons/shield-dark.svg" width="16" height="16" align="absmiddle" alt="" />
-        </picture>
-        <a href="https://github.com/SreeshanthReddy46/Risklens">RiskLens</a>
-      </h3>
-      <p>Real-time UPI fraud detection &amp; decisioning in under 50ms p95 with TreeSHAP and LLM narratives.</p>
-      <a href="https://github.com/SreeshanthReddy46/Risklens">View repository
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/arrow-right-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/icons/arrow-right-light.svg" />
-          <img src="./assets/icons/arrow-right-dark.svg" width="13" height="13" align="absmiddle" alt="" />
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="33.33%" valign="top">
-      <a href="https://github.com/SreeshanthReddy46/Wren-VibeScan">
-        <img src="./assets/project-1.png" alt="Wren — AI Code Security Scanner" width="100%" />
-      </a>
-      <h4>
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/terminal-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/icons/terminal-light.svg" />
-          <img src="./assets/icons/terminal-dark.svg" width="15" height="15" align="absmiddle" alt="" />
-        </picture>
-        <a href="https://github.com/SreeshanthReddy46/Wren-VibeScan">Wren</a>
-      </h4>
-      <sub>Security CLI (wren-security) &amp; GitHub Action scanning AI-generated code for exposed secrets and missing auth.</sub>
-      <br /><br />
-      <sub>
-        <a href="https://github.com/SreeshanthReddy46/Wren-VibeScan">View repository
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/arrow-right-dark.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="./assets/icons/arrow-right-light.svg" />
-            <img src="./assets/icons/arrow-right-dark.svg" width="12" height="12" align="absmiddle" alt="" />
-          </picture>
-        </a>
-      </sub>
-    </td>
-    <td width="33.33%" valign="top">
-      <a href="https://github.com/SreeshanthReddy46/Swastha-setu">
-        <img src="./assets/project-2.png" alt="Swastha Setu — Voice-First Health Triage" width="100%" />
-      </a>
-      <h4>
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/heart-pulse-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/icons/heart-pulse-light.svg" />
-          <img src="./assets/icons/heart-pulse-dark.svg" width="15" height="15" align="absmiddle" alt="" />
-        </picture>
-        <a href="https://github.com/SreeshanthReddy46/Swastha-setu">Swastha Setu</a>
-      </h4>
-      <sub>Voice-first multilingual health triage &amp; verified hospital and blood-bank locator for rural India.</sub>
-      <br /><br />
-      <sub>
-        <a href="https://github.com/SreeshanthReddy46/Swastha-setu">View repository
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/arrow-right-dark.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="./assets/icons/arrow-right-light.svg" />
-            <img src="./assets/icons/arrow-right-dark.svg" width="12" height="12" align="absmiddle" alt="" />
-          </picture>
-        </a>
-      </sub>
-    </td>
-    <td width="33.33%" valign="top">
-      <a href="https://github.com/SreeshanthReddy46/Lucida">
-        <img src="./assets/project-3.png" alt="Lucida — LLM Observability & Eval Harness" width="100%" />
-      </a>
-      <h4>
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/activity-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/icons/activity-light.svg" />
-          <img src="./assets/icons/activity-dark.svg" width="15" height="15" align="absmiddle" alt="" />
-        </picture>
-        <a href="https://github.com/SreeshanthReddy46/Lucida">Lucida</a>
-      </h4>
-      <sub>Drop-in LLM observability &amp; evaluation harness with async rubric judging and live SSE streaming.</sub>
-      <br /><br />
-      <sub>
-        <a href="https://github.com/SreeshanthReddy46/Lucida">View repository
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/arrow-right-dark.svg" />
-            <source media="(prefers-color-scheme: light)" srcset="./assets/icons/arrow-right-light.svg" />
-            <img src="./assets/icons/arrow-right-dark.svg" width="12" height="12" align="absmiddle" alt="" />
-          </picture>
-        </a>
-      </sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://github.com/SreeshanthReddy46/Risklens">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-risklens-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-risklens-light.svg" />
+      <img alt="RiskLens — Real-time UPI fraud detection & decisioning" src="./assets/project-risklens-dark.svg" width="100%" />
+    </picture>
+  </a>
+  <a href="https://github.com/SreeshanthReddy46/Wren-VibeScan">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-wren-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-wren-light.svg" />
+      <img alt="Wren — Security CLI & GitHub Action for AI-generated code" src="./assets/project-wren-dark.svg" width="100%" />
+    </picture>
+  </a>
+  <a href="https://github.com/SreeshanthReddy46/Swastha-setu">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-swastha-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-swastha-light.svg" />
+      <img alt="Swastha Setu — Voice-first multilingual health triage" src="./assets/project-swastha-dark.svg" width="100%" />
+    </picture>
+  </a>
+  <a href="https://github.com/SreeshanthReddy46/Lucida">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/project-lucida-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/project-lucida-light.svg" />
+      <img alt="Lucida — LLM observability & evaluation harness" src="./assets/project-lucida-dark.svg" width="100%" />
+    </picture>
+  </a>
+</div>
 
 <p align="right">
   <sub>
