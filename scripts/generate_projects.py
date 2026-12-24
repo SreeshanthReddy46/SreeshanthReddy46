@@ -122,14 +122,50 @@ def render_banner(proj: dict, idx: int, theme_name: str, b64_img: str) -> str:
     desc_delay = round(base_delay + 0.30, 2)
     link_delay = round(base_delay + 0.45, 2)
 
-    img_x, img_y, img_w, img_h = 4, 12, 226, 127
-    tx = 264
-    title_x = tx + 26
+    img_y, img_w, img_h = 12, 226, 127
+    is_right = (idx % 2 == 1)
     title_w = proj["title_w"] + 28
     # Calm 16s cycle: reveals smoothly in ~0.9s, holds crystal-sharp ~14s, gentle reset
     loop_dur = 16.0
     t_open = round(0.02 + idx * 0.015, 3)
     t_done = round(t_open + 0.065, 3)
+
+    if not is_right:
+        img_x = 4
+        tx = 264
+        icon_x = tx
+        title_x = tx + 26
+        title_anchor = "start"
+        text_anchor = "start"
+        link_x = w - 8
+        link_anchor = "end"
+        link_text = "View repository →"
+        tw_rect = (
+            f'<rect x="{title_x}" y="14" width="{title_w}" height="34">'
+            f'<animate attributeName="width" keyTimes="0;{t_open};{t_done};0.95;1" '
+            f'values="0;0;{title_w};{title_w};0" dur="{loop_dur}s" repeatCount="indefinite"/>'
+            f'</rect>'
+        )
+    else:
+        img_x = w - 4 - img_w  # 750
+        tx = img_x - 34        # 716 (exact symmetric 34px gap)
+        icon_x = tx - 19       # 697..716
+        title_x = tx - 26      # 690
+        title_anchor = "end"
+        text_anchor = "end"
+        link_x = 8
+        link_anchor = "start"
+        link_text = "← View repository"
+        # Wipe smoothly outward from the icon (right-to-left) for right-aligned text
+        tw_left = title_x - title_w
+        tw_rect = (
+            f'<rect x="{tw_left}" y="14" width="{title_w}" height="34">'
+            f'<animate attributeName="x" keyTimes="0;{t_open};{t_done};0.95;1" '
+            f'values="{title_x};{title_x};{tw_left};{tw_left};{title_x}" dur="{loop_dur}s" repeatCount="indefinite"/>'
+            f'<animate attributeName="width" keyTimes="0;{t_open};{t_done};0.95;1" '
+            f'values="0;0;{title_w};{title_w};0" dur="{loop_dur}s" repeatCount="indefinite"/>'
+            f'</rect>'
+        )
 
     divider_svg = (
         f'<line x1="4" y1="{h - 1}" x2="{w - 4}" y2="{h - 1}" stroke="{t["line"]}" stroke-width="1"/>'
@@ -143,12 +179,7 @@ def render_banner(proj: dict, idx: int, theme_name: str, b64_img: str) -> str:
       <rect x="{img_x}" y="{img_y}" width="{img_w}" height="{img_h}" rx="10"/>
     </clipPath>
     <clipPath id="tw-{uid}">
-      <rect x="{title_x}" y="14" width="{title_w}" height="34">
-        <animate attributeName="width"
-                 keyTimes="0;{t_open};{t_done};0.95;1"
-                 values="0;0;{title_w};{title_w};0"
-                 dur="{loop_dur}s" repeatCount="indefinite"/>
-      </rect>
+      {tw_rect}
     </clipPath>
     <style>
       .sans {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }}
@@ -176,25 +207,25 @@ def render_banner(proj: dict, idx: int, theme_name: str, b64_img: str) -> str:
   </g>
 
   <!-- Calm Lucide vector icon -->
-  <g class="fade-img" transform="translate({tx}, 22) scale(0.79)" fill="none" stroke="{icon_color}" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+  <g class="fade-img" transform="translate({icon_x}, 22) scale(0.79)" fill="none" stroke="{icon_color}" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
     {ICONS[proj["icon"]]}
   </g>
 
   <!-- Typewriter project title reveal -->
   <g clip-path="url(#tw-{uid})">
-    <text x="{title_x}" y="38" class="sans" font-size="19.5" font-weight="600" fill="{t['text']}" letter-spacing="-0.25">{html.escape(proj["title"])}</text>
+    <text x="{title_x}" y="38" text-anchor="{title_anchor}" class="sans" font-size="19.5" font-weight="600" fill="{t['text']}" letter-spacing="-0.25">{html.escape(proj["title"])}</text>
   </g>
 
   <!-- Minimalistic 2-line description -->
   <g class="fade-desc">
-    <text x="{tx}" y="68" class="sans" font-size="13.5" fill="{t['muted']}">{html.escape(proj["line1"])}</text>
-    <text x="{tx}" y="88" class="sans" font-size="13.5" fill="{t['muted']}">{html.escape(proj["line2"])}</text>
+    <text x="{tx}" y="68" text-anchor="{text_anchor}" class="sans" font-size="13.5" fill="{t['muted']}">{html.escape(proj["line1"])}</text>
+    <text x="{tx}" y="88" text-anchor="{text_anchor}" class="sans" font-size="13.5" fill="{t['muted']}">{html.escape(proj["line2"])}</text>
   </g>
 
   <!-- Clean plain stack text + subtle link cue (zero pill badges) -->
   <g class="fade-link">
-    <text x="{tx}" y="122" class="mono" font-size="11.5" fill="{t['muted']}" opacity="0.85">{html.escape(proj["stack"])}</text>
-    <text x="{w - 8}" y="122" text-anchor="end" class="sans" font-size="12.5" font-weight="500" fill="{t['link']}">View repository →</text>
+    <text x="{tx}" y="122" text-anchor="{text_anchor}" class="mono" font-size="11.5" fill="{t['muted']}" opacity="0.85">{html.escape(proj["stack"])}</text>
+    <text x="{link_x}" y="122" text-anchor="{link_anchor}" class="sans" font-size="12.5" font-weight="500" fill="{t['link']}">{link_text}</text>
   </g>
 
   {divider_svg}
