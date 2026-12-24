@@ -9,22 +9,42 @@
 
 <br />
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hello-ascii-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hello-ascii-light.svg" />
-    <img alt="Hello, Nice to Meet You" src="./assets/hello-ascii-dark.svg" width="100%" />
-  </picture>
-</div>
+```
+████████████████████████████████████████████████████████████  ██╗  ██╗███████╗██╗     ██╗      ██████╗
+████████████████████████████████████████████████████████████  ██║  ██║██╔════╝██║     ██║     ██╔═══██╗
+███████████████████████████████████`.        ╙██████████████  ███████║█████╗  ██║     ██║     ██║   ██║
+████████████████████████████████▀  ¿▓▓▓▓▓▓▓▓▄/ "████████████  ██╔══██║██╔══╝  ██║     ██║     ██║   ██║
+██████████████████████████████▀.  ▓▓▓▓▓▓▓▓▓▓▓▓   ▐██████████  ██║  ██║███████╗███████╗███████╗╚██████╔╝▄█╗
+██████████████████████████████ `  ▓▓▓▓▓▓▓▓▓▓▓▓  ` ██████████  ╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝ ╚═════╝ ╚═╝
+██████████████████████████████ `  ▓▓▓▓▓▓▓▓▓▓▓▓   ▄██████████
+▀██████████████████████████████▌  ▀▀▓▓▓▓▓▓▓▌╓╖. ████████████  ███╗   ██╗██╗ ██████╗███████╗  ████████╗ ██████╗
+█▄▀██████████████████████████████▄ ╩╦╙▀▀▀▀▀ ╣`,█████████████  ████╗  ██║██║██╔════╝██╔════╝  ╚══██╔══╝██╔═══██╗
+▄▀█▄╙█████████████████████▀▀▀▀█████▄▄ .... ,▄███████▀███████  ██╔██╗ ██║██║██║     █████╗       ██║   ██║   ██║
+██▄▀█▄╙█████████████████▀  ╪╢%╦══~╓,└ ╚▒▒▒ ╙▀|,╓╓═╤H   ▀████  ██║╚██╗██║██║██║     ██╔══╝       ██║   ██║   ██║
+█▀▀▀-▀█▌▄▀█████████████   ║▒▒▒▒▒▒▒▒▒▒╢╦ ╘ -╣▒▒▒▒▒▒▒▒▒╢╕   ▀█  ██║ ╚████║██║╚██████╗███████╗     ██║   ╚██████╔╝
+██▄▀██└║▄▄▄████████████▄          ═╕╕╕╕╕═╕═══════       ▄▄▄▄  ╚═╝  ╚═══╝╚═╝ ╚═════╝╚══════╝     ╚═╝    ╚═════╝
+████▄▀█▌║███  ████████▌         ╕   ╩▒▒▒▒▒▒▒▒▒Ñ          ███
+██████▌Ö▓▌   ▀██████████`╔▒▒╣ █ ▒▒m   ╚▒╢▒▒▒╩ -╣▒ ▌ ▒▒▒ ████  ███╗   ███╗███████╗███████╗████████╗  ██╗   ██╗ ██████╗ ██╗   ██╗
+████ -"" ∞╙,▀.╙▀███████╜ ▒▒▒ ▄█ Ñ   -   S.  ═▒▒▒▒ █ ║▒▒╕└███  ████╗ ████║██╔════╝██╔════╝╚══██╔══╝  ╚██╗ ██╔╝██╔═══██╗██║   ██║
+████████▄ -«   ∞▄.▀",╓═     ╒██   ═╣▒▒ `Ñ╛        █▌ ▒▒▒ ███  ██╔████╔██║█████╗  █████╗     ██║      ╚████╔╝ ██║   ██║██║   ██║
+█████████▌ º     ╤╣▒╣╩^",▄▄███▀  ▒▒╣"     ''''''' ▀▀     `██  ██║╚██╔╝██║██╔══╝  ██╔══╝     ██║       ╚██╔╝  ██║   ██║██║   ██║
+█████████  ▌       ▄▄████████─         ---------    L'▒▒▒ ██  ██║ ╚═╝ ██║███████╗███████╗   ██║        ██║   ╚██████╔╝╚██████╔╝
+▀▀▀▀▀▀▀▀▀▀▀▀▀-     ▀▀▀▀▀▀▀▀▀▀       '╧╧╧╧╧╧╧╧╧`     ╚ ╧╧╧- ▀  ╚═╝     ╚═╝╚══════╝╚══════╝   ╚═╝        ╚═╝    ╚═════╝  ╚═════╝
+```
 
 <br />
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/floating-platforms-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/floating-platforms-light.svg" />
-    <img alt="Floating Tech Stack — Python, JavaScript, React, Node.js, HTML5, CSS3, Git, GitHub, VS Code, C" src="./assets/floating-platforms-dark.svg" width="100%" />
-  </picture>
+  <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="42" height="42" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;
+  <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="42" height="42" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;&nbsp;
+  <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="42" height="42" alt="React" title="React" />&nbsp;&nbsp;&nbsp;
+  <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="42" height="42" alt="Node.js" title="Node.js" />&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/29fd6286-4e7b-4d6c-818f-c4765d5e39a9" width="42" height="42" alt="HTML5" title="HTML5" />&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/67f477ed-6624-42da-99f0-1a7b1a16eecb" width="42" height="42" alt="CSS3" title="CSS3" />&nbsp;&nbsp;&nbsp;
+  <img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="42" height="42" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;
+  <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="42" height="42" alt="GitHub" title="GitHub" />&nbsp;&nbsp;&nbsp;
+  <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="42" height="42" alt="VS Code" title="VS Code" />&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/e0d299f2-767c-4c21-bd49-90f2a19f1a78" width="42" height="42" alt="C" title="C" />
 </div>
 
 <br />
@@ -169,9 +189,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/arcade-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/arcade-light.svg" />
-    <img alt="Sreeshanth Reddy — Contribution Arcade" src="./assets/arcade-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SreeshanthReddy46/SreeshanthReddy46/output/galaga-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SreeshanthReddy46/SreeshanthReddy46/output/galaga-contribution-graph.svg" />
+    <img alt="galaga contribution graph" src="https://raw.githubusercontent.com/SreeshanthReddy46/SreeshanthReddy46/output/galaga-contribution-graph.svg" width="100%" />
   </picture>
 </div>
 
@@ -184,11 +204,11 @@
     <img alt="Building intelligent AI systems & minimal UIs" src="./assets/footer-dark.svg" width="100%" />
   </picture>
   <br />
-  <a href="https://www.linkedin.com/in/sreeshanth-reddy-444302341"><img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" width="24" height="24" align="absmiddle" alt="" />&nbsp;<sub>LinkedIn</sub></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/SreeshanthReddy46"><img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="24" height="24" align="absmiddle" alt="" />&nbsp;<sub>GitHub</sub></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://portfolio.sreeshanth.workers.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/social-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/social-portfolio-light.svg" /><img src="./assets/icons/social-portfolio-dark.svg" width="22" height="22" align="absmiddle" alt="" /></picture>&nbsp;<sub>Portfolio</sub></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:sreeshanthreddy2529@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/social-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/social-email-light.svg" /><img src="./assets/icons/social-email-dark.svg" width="22" height="22" align="absmiddle" alt="" /></picture>&nbsp;<sub>Email</sub></a>
+  <a href="https://www.linkedin.com/in/sreeshanth-reddy-444302341"><img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" width="28" height="28" align="absmiddle" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/SreeshanthReddy46"><img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="28" height="28" align="absmiddle" alt="GitHub" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://portfolio.sreeshanth.workers.dev/"><sub>Portfolio</sub></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:sreeshanthreddy2529@gmail.com"><sub>Email</sub></a>
 </div>
