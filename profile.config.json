@@ -1,7 +1,7 @@
 {
-  "username": "YOUR_USERNAME",
-  "display_name": "Your Name",
-  "prompt_label": "you@github",
+  "username": "SreeshanthReddy46",
+  "display_name": "Sreeshanth Reddy",
+  "prompt_label": "sreeshanth@github",
   "tagline": "Full-Stack & AI Systems Engineer",
   "accent_color": "#F5A623",
   "accent_light": "#B45309",
@@ -34,8 +34,8 @@
       "title": "Contact",
       "items": [
         ["Email", "you@example.com"],
-        ["GitHub", "github.com/YOUR_USERNAME"],
-        ["LinkedIn", "linkedin.com/in/YOUR_USERNAME"],
+        ["GitHub", "github.com/SreeshanthReddy46"],
+        ["LinkedIn", "linkedin.com/in/SreeshanthReddy46"],
         ["Website", "yourdomain.dev"]
       ]
     },
@@ -60,7 +60,7 @@
     "badge": "FEATURED · 2026",
     "description": "Real-time AI workflow orchestration studio with node-based routing, deterministic event replay, and sub-30ms edge telemetry.",
     "tags": ["Next.js", "TypeScript", "Go", "Gemini"],
-    "url": "https://github.com/YOUR_USERNAME/aura-lab",
+    "url": "https://github.com/SreeshanthReddy46/aura-lab",
     "image": "assets/project-spotlight.png"
   },
   "projects": [
@@ -68,21 +68,21 @@
       "title": "MonoPress",
       "description": "Transforms articles and Markdown notes into crisp 1-page editorial summaries with dithered diagrams.",
       "tags": ["Python", "Typst", "CLI"],
-      "url": "https://github.com/YOUR_USERNAME/monopress",
+      "url": "https://github.com/SreeshanthReddy46/monopress",
       "image": "assets/project-1.png"
     },
     {
       "title": "PulseGrid",
       "description": "Minimalist distributed trace viewer and latency profiler built for modern Go and TypeScript services.",
       "tags": ["Go", "React", "OpenTelemetry"],
-      "url": "https://github.com/YOUR_USERNAME/pulsegrid",
+      "url": "https://github.com/SreeshanthReddy46/pulsegrid",
       "image": "assets/project-2.png"
     },
     {
       "title": "VaultDrop",
       "description": "Zero-knowledge encrypted file relay with ephemeral links and client-side WebCrypto key exchange.",
       "tags": ["Rust", "WebCrypto", "Edge"],
-      "url": "https://github.com/YOUR_USERNAME/vaultdrop",
+      "url": "https://github.com/SreeshanthReddy46/vaultdrop",
       "image": "assets/project-3.png"
     }
   ],
